@@ -22,7 +22,7 @@ export default function CareProgramPage() {
     <div className="p-6 max-w-[1600px] space-y-8 font-sans text-slate-600">
       
       {/* --- Page Header --- */}
-      <header className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <header className="flex flex-col md:flex-row md:items-center justify-between gap-4 mr-16">
         <div>
           <h4 className="text-xs font-bold text-[#004e89] uppercase tracking-wider mb-1">Current Plan</h4>
           <h1 className="text-3xl font-bold text-gray-900">Your Care Routine</h1>

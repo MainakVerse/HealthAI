@@ -47,7 +47,7 @@ export default function FinancesPage() {
     <div className="p-6 max-w-[1600px] space-y-8 font-sans text-slate-600">
       
       {/* --- Header --- */}
-      <header className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <header className="flex flex-col md:flex-row md:items-center justify-between gap-4 mr-16">
         <div>
           <h1 className="text-2xl font-bold text-gray-900">Financial Overview</h1>
           <p className="text-gray-500 mt-1">Track your healthcare spending and insurance coverage.</p>

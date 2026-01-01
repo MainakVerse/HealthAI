@@ -4,17 +4,18 @@ import { Geist, Geist_Mono } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import { Preloader } from "@/components/preloader"
 import { LoadingProvider } from "@/components/loading-context"
-import LayoutWrapper from "@/components/layout-wrapper" // Import the persistent shell
+import LayoutWrapper from "@/components/layout-wrapper" 
+import { Providers } from "@/components/providers" // <--- Import this
 import "./globals.css"
 
 const _geist = Geist({
   subsets: ["latin"],
-  variable: "--font-geist-sans", // Define variable for Tailwind
+  variable: "--font-geist-sans",
 })
 
 const _geistMono = Geist_Mono({
   subsets: ["latin"],
-  variable: "--font-geist-mono", // Define variable for Tailwind
+  variable: "--font-geist-mono",
 })
 
 export const metadata: Metadata = {
@@ -24,18 +25,9 @@ export const metadata: Metadata = {
   generator: "v0.app",
   icons: {
     icon: [
-      {
-        url: "/icon-light-32x32.png",
-        media: "(prefers-color-scheme: light)",
-      },
-      {
-        url: "/icon-dark-32x32.png",
-        media: "(prefers-color-scheme: dark)",
-      },
-      {
-        url: "/icon.svg",
-        type: "image/svg+xml",
-      },
+      { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
+      { url: "/icon-dark-32x32.png", media: "(prefers-color-scheme: dark)" },
+      { url: "/icon.svg", type: "image/svg+xml" },
     ],
     apple: "/apple-icon.png",
   },
@@ -49,16 +41,15 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`font-sans antialiased ${_geist.variable} ${_geistMono.variable}`}>
-        <LoadingProvider>
-          <Preloader />
-          {/* We wrap the children in the LayoutWrapper here. 
-            This ensures the SideNav persists while the internal {children} 
-            (your specific pages) update on navigation.
-          */}
-          <LayoutWrapper>
-            {children}
-          </LayoutWrapper>
-        </LoadingProvider>
+        {/* Wrap everything in Providers for Auth Session access */}
+        <Providers>
+          <LoadingProvider>
+            <Preloader />
+            <LayoutWrapper>
+              {children}
+            </LayoutWrapper>
+          </LoadingProvider>
+        </Providers>
         <Analytics />
       </body>
     </html>

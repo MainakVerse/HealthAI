@@ -111,7 +111,7 @@ export default function OrderMedicinePage() {
     <div className="p-6 max-w-[1600px] space-y-8 font-sans text-slate-600">
       
       {/* --- Page Header --- */}
-      <header className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <header className="flex flex-col md:flex-row md:items-center justify-between gap-4 mr-16">
         <div>
            <div className="flex items-center gap-2 text-xs text-gray-500 mb-1">
               <span>Home</span>

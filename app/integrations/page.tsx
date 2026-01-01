@@ -102,7 +102,7 @@ export default function IntegrationsPage() {
     <div className="p-6 max-w-[1600px] space-y-8 font-sans text-slate-600">
       
       {/* --- Header --- */}
-      <header className="flex flex-col md:flex-row md:items-start justify-between gap-4">
+      <header className="flex flex-col md:flex-row md:items-start justify-between gap-4 mr-16">
         <div>
           <h1 className="text-3xl font-bold text-gray-900">Integrations</h1>
           <p className="text-gray-500 mt-2 max-w-2xl">

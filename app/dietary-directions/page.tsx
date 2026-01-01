@@ -39,7 +39,7 @@ export default function DietaryDirectionsPage() {
     <div className="p-6 max-w-[1600px] space-y-8 font-sans text-slate-600">
       
       {/* --- Page Header --- */}
-      <header className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <header className="flex flex-col md:flex-row md:items-center justify-between gap-4 mr-16">
         <div>
           <h1 className="text-2xl font-bold text-gray-900">Dietary Directions</h1>
           <p className="text-gray-500 mt-1">Good Morning, Alex! Stay on track with your nutrition.</p>
@@ -54,10 +54,7 @@ export default function DietaryDirectionsPage() {
             <Plus className="w-5 h-5" />
             Log Meal
           </button>
-          {/* Placeholder User Avatar */}
-          <div className="w-10 h-10 rounded-full bg-orange-100 border-2 border-white shadow-sm overflow-hidden relative">
-             <Image src="https://i.pravatar.cc/150?u=alex" alt="User" fill className="object-cover" />
-          </div>
+         
         </div>
       </header>
 
