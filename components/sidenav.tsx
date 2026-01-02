@@ -18,7 +18,8 @@ import {
   Phone,
   Plus,
   ChevronLeft,
-  ChevronRight
+  ChevronRight,
+  Heart
 } from 'lucide-react';
 
 // Type definition for navigation items
@@ -68,9 +69,12 @@ export default function SideNav({ isCollapsed, toggleSidebar }: SideNavProps) {
 
       {/* --- Header Section --- */}
       <div className={`flex items-center gap-3 py-8 ${isCollapsed ? 'justify-center px-0' : 'px-6'}`}>
-        <div className="flex-shrink-0 flex items-center justify-center w-10 h-10 rounded-xl bg-[#004e89] shadow-sm">
-           <Plus className="text-white w-6 h-6 stroke-[4px]" />
-        </div>
+        <Link 
+            href="/" 
+            className="flex-shrink-0 flex items-center justify-center w-10 h-10 rounded-xl bg-[#004e89] shadow-sm hover:opacity-90 transition-opacity"
+          >
+            <Heart className="text-white w-6 h-6 stroke-[4px]" />
+          </Link>
         
         {!isCollapsed && (
           <div className="overflow-hidden whitespace-nowrap">
