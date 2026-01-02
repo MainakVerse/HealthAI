@@ -22,14 +22,9 @@ export const metadata: Metadata = {
   title: "HealthIQ - AI-Powered Health Risk Detection & Guidance",
   description:
     "Non-diagnostic risk assessment and preventive care guidance. Understand your health risks across 25 conditions with complete privacy protection.",
-  generator: "v0.app",
-  icons: {
-    icon: [
-      { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
-      { url: "/icon-dark-32x32.png", media: "(prefers-color-scheme: dark)" },
-      { url: "/icon.svg", type: "image/svg+xml" },
-    ],
-    apple: "/apple-icon.png",
+  generator: "MainakVerse",
+ icons: {
+    icon: "/favicon.ico",
   },
 }
 
